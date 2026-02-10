@@ -1,0 +1,46 @@
+name: application_1
+description: "A new Flutter project."
+publish_to: 'none'
+
+version: 1.0.3+3
+
+environment:
+  sdk: ^3.8.0-133.0.dev
+
+dependencies:
+  flutter:
+    sdk: flutter
+  pdf: ^3.11.1
+  path_provider: ^2.1.5
+  open_file: ^3.5.7
+  shared_preferences: ^2.3.2
+  image_picker: ^1.1.2
+  file_picker: ^8.1.2
+  cached_network_image: ^3.3.1
+  flutter_secure_storage: ^9.0.0
+  http: ^1.2.2
+  cupertino_icons: ^1.0.8
+  assets: ^0.0.2
+  flutter_launcher_icons: ^0.14.4
+  url_launcher: ^6.3.2
+  intl: ^0.20.2
+  printing: ^5.13.3
+  
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/images/
+flutter_icons:
+  android: true        # or "launcher_icon" for a custom name
+  ios: true
+  image_path: assets/images/LOGO_S.png
+
+  # (Optional) Better Android adaptive icon
+  adaptive_icon_background: "#FFFFFF"     # or an image: assets/adaptive_bg.png
+  adaptive_icon_foreground: assets/images/LOGO_S.png
